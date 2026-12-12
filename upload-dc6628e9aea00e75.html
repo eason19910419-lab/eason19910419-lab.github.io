@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>洪啟平 接案作品集</title>
+<meta name="description" content="洪啟平｜系統開發接案。網頁系統與後台、瀏覽器擴充功能與自動化工具、資料分析與報表、雲端部署與維運。">
+<meta property="og:title" content="洪啟平｜系統開發接案">
+<meta property="og:description" content="十年以上系統導入與專案經驗。網頁系統、擴充功能與自動化、資料分析、雲端部署。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--ink:light-dark(#111214,#ececee);--soft:light-dark(#53565c,#a3a6ab);--panel:light-dark(#ffffff,#1d1f22);--line:light-dark(#cfd1d5,#2e3034);--acc:#ff4f00;--dark:#141517}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Geist,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:700;line-height:1.1;margin:0;letter-spacing:-.01em}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.band{padding-block:clamp(44px,6vw,96px)}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:62px}
+nav b{font-size:18px;display:flex;align-items:center;gap:10px}
+nav b i{width:12px;height:12px;border-radius:50%;background:var(--acc);display:block}
+nav .links{display:flex;gap:2px}
+nav .links a{flex:none;text-decoration:none;padding:10px 12px;font-size:15px;color:var(--soft);border-radius:8px}
+nav .links a:hover{color:var(--ink)}
+@media(max-width:600px){nav .links a:not(.cta){display:none}}
+.cta{background:var(--ink);color:var(--bg)!important;border-radius:999px!important;padding:10px 18px!important;font-weight:500}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-height:min(78vh,720px)}
+.hero .copy{padding:clamp(40px,6vw,88px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center;gap:22px}
+.hero .kicker{display:flex;align-items:center;gap:10px;font-size:15px;color:var(--soft)}
+.hero .kicker i{width:28px;height:2px;background:var(--acc);display:block}
+.hero h1{font-size:clamp(38px,5.4vw,52px);line-height:1.05}
+.hero p{margin:0;font-size:17px;color:var(--soft);max-width:32em}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;max-width:520px}
+.figs div{background:var(--panel);padding:14px 16px}
+.figs b{display:block;font-size:clamp(22px,2.6vw,30px);line-height:1.1}
+.figs b em{font-style:normal;color:var(--acc)}
+.figs span{font-size:13px;color:var(--soft)}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;text-decoration:none;font-weight:500;border:1.5px solid var(--ink);font-size:16px}
+.btn.solid{background:var(--acc);border-color:var(--acc);color:#111}
+.art{background:var(--dark);display:flex;align-items:center;justify-content:center;padding:clamp(24px,4vw,56px);position:relative;overflow:hidden}
+.art svg{width:100%;max-width:640px;height:auto;display:block;position:relative}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);min-height:0}.art{order:-1}}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 32px;margin-bottom:clamp(24px,3.5vw,44px)}
+.head h2{font-size:clamp(30px,3.8vw,44px)}
+.head p{margin:0;color:var(--soft);max-width:32em}
+.svcs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.svc{background:var(--panel);border-radius:18px;padding:26px 24px;display:flex;flex-direction:column;gap:10px}
+.svc svg{width:52px;height:52px}
+.svc h3{font-size:21px;margin-top:6px}
+.svc p{margin:0;color:var(--soft);font-size:15px}
+.svc ul{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.svc li{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+.cases{background:var(--dark);color:#ececee;--soft:#a3a6ab;--line:#2e3034}
+.case{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,56px);align-items:center;padding-block:clamp(24px,3.5vw,44px);border-top:1px solid var(--line)}
+.case:first-of-type{border-top:0;padding-top:0}
+.case .pic{background:#1d1f22;border-radius:18px;padding:clamp(16px,2.4vw,28px)}
+.case .pic svg{width:100%;height:auto;display:block}
+.case .tag{display:inline-block;background:var(--acc);color:#111;font-size:13px;font-weight:500;border-radius:999px;padding:3px 12px;margin-bottom:14px}
+.case h3{font-size:clamp(22px,2.5vw,30px);margin-bottom:14px}
+.case p{margin:0 0 16px;color:#cfd1d5}
+.case dl{margin:0;display:grid;grid-template-columns:4em minmax(0,1fr);gap:10px 16px;font-size:15px;border-top:1px solid var(--line);padding-top:16px}
+.case dt{color:var(--acc);font-weight:500}
+.case dd{margin:0}
+@media(max-width:760px){.case{grid-template-columns:minmax(0,1fr)}}
+.scale{position:relative;margin-top:8px}
+.ticks{height:34px;border-bottom:2px solid var(--ink);background:repeating-linear-gradient(90deg,var(--ink) 0 1px,transparent 1px 2.5%) bottom/100% 12px no-repeat}
+.marks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.mark{position:relative;padding-top:26px}
+.mark::before{content:"";position:absolute;top:-36px;left:0;width:2px;height:36px;background:var(--ink)}
+.mark:first-child::after{content:"";position:absolute;top:-50px;left:-8px;border:9px solid transparent;border-top:14px solid var(--acc)}
+.mark small{color:var(--soft);font-size:14px}
+.mark h3{font-size:20px;margin:4px 0 8px}
+.mark p{margin:0;color:var(--soft);font-size:15px}
+@media(max-width:760px){.ticks{display:none}.marks{grid-template-columns:minmax(0,1fr);gap:0;border-left:2px solid var(--ink);margin-left:8px}.mark{padding:0 0 24px 22px}.mark::before{top:8px;left:-8px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--ink)}.mark:first-child::before{background:var(--acc);border-color:var(--acc)}.mark:first-child::after{display:none}}
+.note{margin-top:32px;display:inline-flex;align-items:center;gap:10px;background:var(--panel);border-radius:999px;padding:10px 18px;font-size:15px}
+.note i{width:8px;height:8px;border-radius:50%;background:var(--acc)}
+.faq{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:12px}
+details{background:var(--panel);border-radius:14px;padding:4px 20px}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:56px;font-weight:500;font-size:17px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:24px;color:var(--acc);flex:none}
+details[open] summary::after{content:"−"}
+details p{margin:0 0 18px;color:var(--soft)}
+.contact{background:var(--acc);color:#111}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.contact h2{font-size:clamp(32px,4.4vw,52px);line-height:1.05}
+.contact p{margin:16px 0 0;font-size:17px;max-width:30em}
+.ways{display:grid;gap:12px}
+.way{background:#111214;color:#ececee;border-radius:18px;padding:20px 22px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.way small{display:block;color:#a3a6ab;font-size:14px}
+.way strong{font-size:clamp(22px,2.6vw,28px);font-weight:700;letter-spacing:.01em}
+.way button,.way a.go{font:inherit;font-size:15px;font-weight:500;min-height:44px;padding:0 20px;border-radius:999px;border:0;background:var(--acc);color:#111;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+@media(max-width:760px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+footer{background:#111214;color:#8d9096;font-size:14px}
+footer .wrap{padding-block:22px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b><i></i>洪啟平</b><div class="links"><a href="#services">服務</a><a href="#cases">案例</a><a href="#process">合作方式</a><a href="#faq">常見問題</a><a class="cta" href="#contact">聯絡我</a></div></div></nav>
+
+<header class="hero">
+  <div class="copy">
+    <div class="kicker"><i></i>系統開發接案</div>
+    <h1>洪啟平<br>幫你把手工作業變成系統</h1>
+    <p>十年以上的系統導入與專案經驗。從需求釐清、開發到上線維運，把每天重複的點選、複製貼上和整理資料，變成穩定好用的系統與工具。目前利用晚上和週末接案。</p>
+    <div class="figs">
+      <div><b>10<em>+</em></b><span>年系統導入與專案經驗</span></div>
+      <div><b>4</b><span>類可接的案子</span></div>
+      <div><b>夜間<em>/</em>週末</b><span>接案時段</span></div>
+    </div>
+    <div class="actions"><a class="btn solid" href="#contact">LINE 聯絡我</a><a class="btn" href="#cases">看近期案例</a></div>
+  </div>
+  <div class="art" aria-hidden="true">
+    <svg viewBox="0 0 640 520" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="win" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9eaec"/></linearGradient>
+        <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a2c30"/><stop offset="1" stop-color="#141517"/></linearGradient>
+        <linearGradient id="dial" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f5f6"/><stop offset="1" stop-color="#cfd1d5"/></linearGradient>
+      </defs>
+      <circle cx="140" cy="90" r="220" fill="url(#glow)" opacity=".9"/>
+      <g stroke="#2a2c30" stroke-width="1">
+        <path d="M0 470h640M0 500h640"/>
+        <path d="M40 450v70M120 450v70M200 450v70M280 450v70M360 450v70M440 450v70M520 450v70M600 450v70"/>
+      </g>
+      <rect x="44" y="58" width="420" height="330" rx="16" fill="#000" opacity=".35" transform="translate(14 16)"/>
+      <rect x="44" y="58" width="420" height="330" rx="16" fill="url(#win)"/>
+      <path d="M44 74a16 16 0 0 1 16-16h388a16 16 0 0 1 16 16v24H44z" fill="#111214"/>
+      <circle cx="66" cy="78" r="5" fill="#ff4f00"/><circle cx="84" cy="78" r="5" fill="#53565c"/><circle cx="102" cy="78" r="5" fill="#53565c"/>
+      <rect x="124" y="69" width="250" height="18" rx="9" fill="#2a2c30"/>
+      <rect x="44" y="97" width="420" height="2" fill="#fff" opacity=".6"/>
+      <text x="66" y="130" font-family="Noto Sans TC,sans-serif" font-size="15" font-weight="700" fill="#111214">訂單管理後台</text>
+      <g font-family="Geist,Noto Sans TC,sans-serif" font-size="12" fill="#53565c">
+        <rect x="66" y="144" width="104" height="62" rx="10" fill="#fff" stroke="#cfd1d5"/><text x="80" y="166">今日訂單</text><text x="80" y="194" font-size="22" font-weight="700" fill="#111214">128</text>
+        <rect x="180" y="144" width="104" height="62" rx="10" fill="#fff" stroke="#cfd1d5"/><text x="194" y="166">待出貨</text><text x="194" y="194" font-size="22" font-weight="700" fill="#ff4f00">36</text>
+      </g>
+      <rect x="66" y="218" width="218" height="150" rx="10" fill="#fff" stroke="#cfd1d5"/>
+      <text x="82" y="242" font-family="Noto Sans TC,sans-serif" font-size="12" fill="#53565c">每週報表</text>
+      <g fill="#cfd1d5">
+        <rect x="84" y="306" width="18" height="46" rx="3"/><rect x="112" y="284" width="18" height="68" rx="3"/><rect x="140" y="296" width="18" height="56" rx="3"/>
+        <rect x="168" y="266" width="18" height="86" rx="3" fill="#111214"/><rect x="196" y="278" width="18" height="74" rx="3"/><rect x="224" y="252" width="18" height="100" rx="3" fill="#ff4f00"/>
+      </g>
+      <path d="M84 352h170" stroke="#111214" stroke-width="1.5"/>
+      <g transform="translate(318 104)">
+        <rect width="250" height="300" rx="16" fill="#000" opacity=".4" transform="translate(12 16)"/>
+        <rect width="250" height="300" rx="16" fill="#fff"/>
+        <path d="M0 16a16 16 0 0 1 16-16h218a16 16 0 0 1 16 16v30H0z" fill="#ff4f00"/>
+        <text x="18" y="30" font-family="Noto Sans TC,sans-serif" font-size="14" font-weight="700" fill="#111214">批次加入購物車</text>
+        <g font-family="Geist,Noto Sans TC,sans-serif" font-size="13" fill="#111214">
+          <g transform="translate(0 64)"><rect x="16" y="0" width="16" height="16" rx="4" fill="#111214"/><path d="M19.5 8l3 3 6-6" stroke="#fff" stroke-width="2" fill="none"/><text x="42" y="13">SKU-1042</text><rect x="168" y="-2" width="62" height="20" rx="10" fill="#e3f4ea"/><text x="186" y="12" font-size="12" fill="#167a45">成功</text></g>
+          <g transform="translate(0 102)"><rect x="16" y="0" width="16" height="16" rx="4" fill="#111214"/><path d="M19.5 8l3 3 6-6" stroke="#fff" stroke-width="2" fill="none"/><text x="42" y="13">SKU-1043</text><rect x="168" y="-2" width="62" height="20" rx="10" fill="#e3f4ea"/><text x="186" y="12" font-size="12" fill="#167a45">成功</text></g>
+          <g transform="translate(0 140)"><rect x="16" y="0" width="16" height="16" rx="4" fill="#111214"/><path d="M19.5 8l3 3 6-6" stroke="#fff" stroke-width="2" fill="none"/><text x="42" y="13">SKU-1051</text><rect x="168" y="-2" width="62" height="20" rx="10" fill="#fde4d9"/><text x="186" y="12" font-size="12" fill="#b33a00">失敗</text></g>
+          <g transform="translate(0 178)"><rect x="16" y="0" width="16" height="16" rx="4" fill="#fff" stroke="#9a9da3"/><text x="42" y="13" fill="#7a7d83">SKU-1060</text><text x="186" y="12" font-size="12" fill="#9a9da3">待處理</text></g>
+        </g>
+        <rect x="16" y="244" width="218" height="38" rx="19" fill="#111214"/>
+        <text x="125" y="268" text-anchor="middle" font-family="Noto Sans TC,sans-serif" font-size="13" font-weight="700" fill="#ff4f00">一鍵加入購物車</text>
+      </g>
+      <g transform="translate(150 430)">
+        <ellipse cx="6" cy="62" rx="76" ry="10" fill="#000" opacity=".45"/>
+        <circle r="70" fill="#111214" stroke="#53565c" stroke-width="2"/>
+        <circle r="58" fill="url(#dial)"/>
+        <path d="M-46 14A48 48 0 0 1 46 14" fill="none" stroke="#111214" stroke-width="3" stroke-dasharray="2 7"/>
+        <path d="M22 -10A48 48 0 0 1 46 14" fill="none" stroke="#ff4f00" stroke-width="5"/>
+        <path d="M0 0L34 -24" stroke="#ff4f00" stroke-width="4" stroke-linecap="round"/>
+        <circle r="7" fill="#111214"/>
+        <text y="38" text-anchor="middle" font-family="Noto Sans TC,sans-serif" font-size="11" fill="#53565c">雲端規格</text>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<section id="services" class="band"><div class="wrap">
+  <div class="head"><h2>可以接的案子</h2><p>小型系統、內部工具、自動化流程都可以談，先聊需求再決定做法。</p></div>
+  <div class="svcs" id="svc"></div>
+</div></section>
+
+<section id="cases" class="band cases"><div class="wrap">
+  <div class="head"><h2>近期案例</h2><p>為保護業主隱私，案例不列公司名稱，只說明做了什麼。</p></div>
+  <div id="caselist"></div>
+</div></section>
+
+<section id="process" class="band"><div class="wrap">
+  <div class="head"><h2>合作方式</h2><p>以文字訊息溝通為主，需求、報價和進度都有紀錄可查。</p></div>
+  <div class="scale"><div class="ticks"></div><div class="marks" id="steps"></div></div>
+  <div class="note"><i></i>個人接案，可開立勞務報酬單（不開發票）。</div>
+</div></section>
+
+<section id="faq" class="band" style="padding-top:0"><div class="wrap">
+  <div class="head"><h2>常見問題</h2></div>
+  <div class="faq" id="faqlist"></div>
+</div></section>
+
+<section id="contact" class="band contact"><div class="wrap">
+  <div><h2>有想做的系統或工具？</h2><p>加 LINE 或臉書私訊我，簡單說明現在的作業方式和想解決的問題，我會先回覆可行做法與大概的時程。</p></div>
+  <div class="ways">
+    <div class="way"><div><small>LINE ID</small><strong id="lineid">aries800419</strong></div><button type="button" id="copy">複製 LINE ID</button></div>
+    <div class="way"><div><small>臉書私訊</small><strong>洪啟平</strong></div><a class="go" href="https://www.facebook.com/share/1CTHN5bA6w/?mibextid=wwXIfr" target="_blank" rel="noopener">開啟臉書</a></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap"><span>© 2026 洪啟平</span><span>系統開發｜網頁系統｜自動化工具</span></div></footer>
+
+<script>
+{
+  const ic={
+    web:'<rect x="4" y="8" width="44" height="34" rx="6" fill="none" stroke="currentColor" stroke-width="3"/><path d="M4 17h44" stroke="currentColor" stroke-width="3"/><rect x="11" y="23" width="14" height="12" rx="2" fill="#ff4f00"/><path d="M30 25h11M30 32h8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>',
+    auto:'<rect x="6" y="6" width="22" height="22" rx="5" fill="none" stroke="currentColor" stroke-width="3"/><rect x="24" y="24" width="22" height="22" rx="5" fill="#ff4f00"/><path d="M34 12h8v8M18 40h-8v-8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>',
+    data:'<path d="M6 46h40" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><rect x="9" y="28" width="8" height="14" rx="2" fill="currentColor"/><rect x="22" y="18" width="8" height="24" rx="2" fill="currentColor"/><rect x="35" y="8" width="8" height="34" rx="2" fill="#ff4f00"/>',
+    cloud:'<path d="M15 38a10 10 0 0 1 1-20 13 13 0 0 1 25 3 8.5 8.5 0 0 1-1 17z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M26 44V27m0 0l-6 6m6-6l6 6" fill="none" stroke="#ff4f00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>'
+  };
+  const svc=[
+    ["web","網頁系統與後台","訂單、預約、會員、內部管理系統，從資料表設計到操作介面。",["訂單與出貨管理","預約與排程","會員與權限","內部管理後台"]],
+    ["auto","擴充功能與自動化","把每天重複點選、複製貼上的工作交給程式。",["Chrome 擴充功能","批次操作","資料整理與轉檔","網頁資料擷取"]],
+    ["data","資料分析與報表","把散在各處的資料整理成看得懂、能決策的報表。",["統計分析","成效評估","資料庫整合","定期報表"]],
+    ["cloud","雲端部署與維運","系統上線、規格調整與日常維護。",["雲端主機部署","依流量調整規格","狀態檢查","上線後維護"]]
+  ];
+  const pics=[
+    '<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg"><rect x="16" y="26" width="168" height="196" rx="10" fill="#fff"/><rect x="16" y="26" width="168" height="30" rx="10" fill="#1f7a45"/><rect x="16" y="46" width="168" height="10" fill="#1f7a45"/><text x="30" y="46" font-family="Geist,sans-serif" font-size="13" font-weight="700" fill="#fff">商品清單.xlsx</text><g font-family="Geist,sans-serif" font-size="12" fill="#53565c"><text x="30" y="82">SKU-1042　x 20</text><text x="30" y="110">SKU-1043　x 12</text><text x="30" y="138">SKU-1051　x 8</text><text x="30" y="166">SKU-1060　x 30</text><text x="30" y="194">SKU-1072　x 5</text></g><path d="M196 124h40m-12-12l12 12-12 12" fill="none" stroke="#ff4f00" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="250" y="40" width="134" height="170" rx="12" fill="#fff"/><path d="M250 52a12 12 0 0 1 12-12h110a12 12 0 0 1 12 12v18H250z" fill="#ff4f00"/><text x="262" y="60" font-family="Noto Sans TC,sans-serif" font-size="12" font-weight="700" fill="#111">購物車</text><g font-family="Noto Sans TC,sans-serif" font-size="11"><rect x="262" y="84" width="110" height="22" rx="11" fill="#e3f4ea"/><text x="276" y="99" fill="#167a45">4 筆成功</text><rect x="262" y="114" width="110" height="22" rx="11" fill="#fde4d9"/><text x="276" y="129" fill="#b33a00">1 筆失敗，可重試</text></g><rect x="262" y="166" width="110" height="28" rx="14" fill="#111"/><text x="317" y="185" text-anchor="middle" font-family="Noto Sans TC,sans-serif" font-size="11" fill="#ff4f00">一鍵加入</text></svg>',
+    '<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg"><path d="M20 200h360" stroke="#53565c" stroke-width="2"/><path d="M20 180C70 180 90 176 120 170S150 60 200 52s70 108 100 116 60 12 80 12" fill="none" stroke="#ff4f00" stroke-width="4" stroke-linecap="round"/><path d="M20 180C70 180 90 176 120 170S150 60 200 52s70 108 100 116 60 12 80 12V200H20z" fill="#ff4f00" opacity=".12"/><rect x="132" y="24" width="136" height="26" rx="13" fill="#2a2c30"/><text x="200" y="42" text-anchor="middle" font-family="Noto Sans TC,sans-serif" font-size="12" fill="#ececee">直播時段流量</text><g font-family="Noto Sans TC,sans-serif" font-size="12"><rect x="60" y="208" width="96" height="26" rx="13" fill="#ececee"/><text x="108" y="226" text-anchor="middle" fill="#111">直播前調高</text><rect x="244" y="208" width="96" height="26" rx="13" fill="#ececee"/><text x="292" y="226" text-anchor="middle" fill="#111">直播後還原</text></g><path d="M108 206v-28M292 206v-30" stroke="#ececee" stroke-width="2" stroke-dasharray="3 4"/></svg>',
+    '<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg"><g font-family="Noto Sans TC,sans-serif" font-size="12" fill="#a3a6ab"><text x="20" y="40">測驗 A</text><text x="20" y="110">測驗 B</text><text x="20" y="180">測驗 C</text></g><g><rect x="80" y="26" width="220" height="16" rx="4" fill="#ff4f00"/><rect x="80" y="48" width="180" height="16" rx="4" fill="#53565c"/><rect x="80" y="96" width="200" height="16" rx="4" fill="#ff4f00"/><rect x="80" y="118" width="190" height="16" rx="4" fill="#53565c"/><rect x="80" y="166" width="240" height="16" rx="4" fill="#ff4f00"/><rect x="80" y="188" width="200" height="16" rx="4" fill="#53565c"/></g><g font-family="Noto Sans TC,sans-serif" font-size="12" fill="#ececee"><rect x="80" y="216" width="12" height="12" rx="2" fill="#ff4f00"/><text x="98" y="227">有使用平台</text><rect x="190" y="216" width="12" height="12" rx="2" fill="#53565c"/><text x="208" y="227">沒有使用</text></g><text x="390" y="234" text-anchor="end" font-family="Noto Sans TC,sans-serif" font-size="10" fill="#7a7d83">示意圖</text></svg>'
+  ];
+  const cases=[
+    ["電商採購","Chrome 擴充功能：Excel 商品清單一鍵批次加入購物車","業主每次採購要逐筆打開商品頁、選規格、填數量再加入購物車，商品一多就很花時間也容易漏。",[["做法","讀取 Excel 商品清單，在擴充功能裡勾選要買的品項，一鍵批次加入電商平台購物車"],["成果","每一筆都回報成功或失敗，失敗的品項一眼就能找到再處理"]]],
+    ["直播網站","直播活動網站前端與雲端規格擴充、還原腳本","直播當下流量會暴增，平常又不需要那麼高的規格，手動調整容易出錯。",[["做法","負責網站前端開發與雲端部署，另外做好直播前調高、直播後還原的一鍵腳本，正式機與測試機都適用"],["成果","業主照腳本操作就能在活動前後切換規格，平時維持低成本"]]],
+    ["資料分析","數位學習平台成效分析","比較有使用和沒有使用數位學習平台的學生，在測驗成績上的差異。",[["做法","建立資料清理與統計分析流程，依不同測驗分別分析"],["交付","書面分析報告，分析過程確保個人資料不外流"]]]
+  ];
+  const steps=[
+    ["訊息釐清需求","先用文字訊息了解現在的作業方式、想解決的問題和預算範圍。"],
+    ["報價與時程","確認範圍後提供報價、工期與交付內容，雙方同意再開始。"],
+    ["開發與回報","依時程開發，過程中定期回報進度，讓你隨時知道做到哪。"],
+    ["交付與說明","交付程式碼與操作說明，上線後的問題也可以再討論維護方式。"]
+  ];
+  const faq=[
+    ["可以開發票嗎？","個人接案，可開立勞務報酬單，不開發票。"],
+    ["什麼時候可以聯絡？","目前利用晚上和週末接案，隨時可以傳訊息，看到後會回覆。"],
+    ["小案子也可以談嗎？","可以。小型系統、內部工具、自動化流程都可以談，先聊需求再決定做法。"],
+    ["交付時會拿到什麼？","程式碼與操作說明。上線後的問題也可以再討論維護方式。"]
+  ];
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  document.getElementById('svc').innerHTML=svc.map(s=>`<div class="svc"><svg viewBox="0 0 52 52" aria-hidden="true">${ic[s[0]]}</svg><h3>${esc(s[1])}</h3><p>${esc(s[2])}</p><ul>${s[3].map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+  document.getElementById('caselist').innerHTML=cases.map((c,i)=>`<article class="case"><div class="pic" aria-hidden="true">${pics[i]}</div><div><span class="tag">${esc(c[0])}</span><h3>${esc(c[1])}</h3><p>${esc(c[2])}</p><dl>${c[3].map(d=>`<dt>${esc(d[0])}</dt><dd>${esc(d[1])}</dd>`).join('')}</dl></div></article>`).join('');
+  document.getElementById('steps').innerHTML=steps.map((s,i)=>`<div class="mark"><small>第 ${i+1} 步</small><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p></div>`).join('');
+  document.getElementById('faqlist').innerHTML=faq.map(f=>`<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join('');
+  const btn=document.getElementById('copy');
+  btn.addEventListener('click',async()=>{
+    const id=document.getElementById('lineid').textContent;
+    try{await navigator.clipboard.writeText(id);btn.textContent='已複製';}
+    catch(e){const r=document.createRange();r.selectNodeContents(document.getElementById('lineid'));const s=getSelection();s.removeAllRanges();s.addRange(r);btn.textContent='已選取，請複製';}
+    setTimeout(()=>{btn.textContent='複製 LINE ID'},2000);
+  });
+}
+</script>
+</body>
+</html>
